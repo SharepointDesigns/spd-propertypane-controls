@@ -1,11 +1,15 @@
 # @spdesigns/propertypane-controls
 
-Reusable SPFx PropertyPane controls — a single/dual color picker and an image
-picker — shared across SPFx webparts instead of copy-pasted into each one.
+Reusable SPFx PropertyPane controls — a single/dual color picker, an image
+picker, and a heading dropdown — shared across SPFx webparts instead of
+copy-pasted into each one.
+
+Developed and maintained by [SharePoint Designs](https://www.sharepointdesigns.com/),
+a SharePoint product and development company.
 
 ![Property pane controls hero](assets/hero%20image.png)
 
-> A complete, runnable example wiring up all three controls in one web part
+> A complete, runnable example wiring up the controls in one web part
 > lives in [`example-usage.ts`](example-usage.ts).
 
 ## What's included
@@ -278,3 +282,18 @@ font sizes (e.g. a CSS custom property).
 ### 1.0.0
 - Initial release: `ColorPropertyControls` (single + dual color pickers) and
   `PropertyPaneImagePickerField`.
+
+## About SharePoint Designs
+
+[SharePoint Designs](https://www.sharepointdesigns.com/) is a SharePoint
+product and development company building enterprise-grade solutions on
+Microsoft 365.
+
+Our products include **Sangha**, an employee experience platform, and
+**DocVault**, a document management system, both built on SharePoint.
+
+We also specialize in custom SharePoint development, SPFx web parts, Power
+Platform solutions, and AI agents.
+
+This package is part of our commitment to contributing reusable components to
+the SharePoint developer community.
